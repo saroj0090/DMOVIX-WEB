@@ -25,7 +25,7 @@ import {
   getTMDBSeasons,
   getTMDBSimilarMedia,
   searchTMDB
-} from "./tmdb";
+} from "../../lib/tmdb";
 
 export async function getAnime(page = 1) {
   return {
