@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars for local Cloudflare Workers preview.
+# Never commit real credentials.
+NEXTJS_ENV=development
+TMDB_API_KEY=
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_CHANNEL_ID=
+LIVE_TV_API_URL=
