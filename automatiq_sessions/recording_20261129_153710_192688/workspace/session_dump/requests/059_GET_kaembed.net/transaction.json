@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "index": 59,
+    "unique_id": "29876.209_07790ef0",
+    "method": "GET",
+    "url": "https://kaembed.net/embed-27dezy0nwbhx.html?subget=https%3A%2F%2Fqqqcdn.cloud%2Fsubtitles%2Ffs%2Ftoken%2F1g5jdcp.json",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947094.6563745,
+      "response_received_unix": 1795947095.3166804,
+      "loading_finished_unix": 1795947095.3244593,
+      "duration_ms": 660.31
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "https://ww1.vidspeed.sbs",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=300",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a620d43f8fc60c79-MRS",
+      "content-encoding": "zstd",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Sun, 29 Nov 2026 10:11:35 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tJENIb0d%2BXEYAkXF4LCKdxYZzUezjQrflTnG%2FXJth%2BQtOEWr6ROMfGkspLhiT5%2FuZreaL545WeTSdww%2BhpBnQctUaogVlh0pouAcL7ajQdeAQBs669RaUkpfHErl7w%3D%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "Accept-Encoding, Origin",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "ALLOWALL, ALLOWALL"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "html",
+      "mime_type": "text/html",
+      "extension": "html",
+      "all_extensions": [
+        "html",
+        "htm",
+        "xhtml",
+        "xht"
+      ],
+      "description": "HTML document",
+      "confidence": 0.9670451283454895,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

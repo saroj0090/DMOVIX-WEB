@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "index": 262,
+    "unique_id": "6548.680_a0e31296",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/poprf_ristretto_wasm_bg.ol6aDA5t.wasm",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946783.284236,
+      "response_received_unix": 1795946783.302227,
+      "loading_finished_unix": 1795946783.303756,
+      "duration_ms": 17.99
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-max-age": "31536000",
+      "content-encoding": "br",
+      "etag": "W/\"ef219f32a96ee202a6dd9748d85225af\"",
+      "x-amz-version-id": "6m.p6HS2kKWWKvpJYTTb.B62LinBhpo.",
+      "age": "1435243",
+      "access-control-allow-methods": "GET, HEAD",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "ZmU_Co2TJrvhysCpEYeQ0J-fqLen4qEa-Z6qpAVkz8APZ59PI8kfZA==",
+      "date": "Thu, 12 Nov 2026 19:25:18 GMT",
+      "content-type": "application/wasm",
+      "last-modified": "Thu, 12 Nov 2026 09:21:31 GMT",
+      "vary": "Accept-Encoding,Origin,Access-Control-Request-Headers,Access-Control-Request-Method",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 258dae00745f74ffb9f4d3e7381b7212.cloudfront.net (CloudFront)",
+      "access-control-allow-origin": "*",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "wasm",
+      "mime_type": "application/wasm",
+      "extension": "wasm",
+      "all_extensions": [
+        "wasm"
+      ],
+      "description": "Web Assembly",
+      "confidence": 0.9999853372573853,
+      "is_text": false,
+      "group": "executable"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

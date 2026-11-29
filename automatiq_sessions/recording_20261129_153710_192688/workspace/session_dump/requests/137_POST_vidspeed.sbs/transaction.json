@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "index": 137,
+    "unique_id": "29876.76_8e649d58",
+    "method": "POST",
+    "url": "https://vidspeed.sbs/embed/_log",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946833.1146014,
+      "response_received_unix": 1795946834.0902593,
+      "loading_finished_unix": null,
+      "duration_ms": 975.66
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://vidspeed.sbs/embed/movie/533535/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": {
+      "label": "txt",
+      "mime_type": "text/plain",
+      "extension": "txt",
+      "all_extensions": [
+        "txt"
+      ],
+      "description": "Generic text document",
+      "confidence": 0.3832078278064728,
+      "is_text": true,
+      "group": "text"
+    },
+    "has_payload": true
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private, no-transform",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a620cddc1ff2b24a-MRS",
+      "content-encoding": "br",
+      "content-security-policy": "frame-ancestors *",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "referrer-policy": "same-origin, same-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HkGRN%2BYYBXy8PL68OzgcniqmnhpSpfIg05w1EXhp5EY7V3NNFabddRTO1aTyT5K3IkTdtApS0MKwvRCE4oohtWKlJiLMemyOdV5lNsZE7aAPz0e2px%2BYj43lfd9XiIE%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "Accept-Encoding",
+      "x-cache-age": "0",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-permitted-cross-domain-policies": "master-only",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

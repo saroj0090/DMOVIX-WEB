@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "index": 71,
+    "unique_id": "29876.220_81641c0e",
+    "method": "GET",
+    "url": "https://cookiebakers23blog.xyz/play/68a057006cb717e1/seng/seg_00000.vtt",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947097.3252573,
+      "response_received_unix": 1795947097.5302374,
+      "loading_finished_unix": 1795947097.8931174,
+      "duration_ms": 204.98
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "age": "77141",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620d44e4e06e1a0-MRS",
+      "content-length": "125347",
+      "content-type": "text/vtt",
+      "date": "Sun, 29 Nov 2026 10:11:37 GMT",
+      "etag": "\"6a809678-1e9a3\"",
+      "last-modified": "Sat, 15 Aug 2026 16:40:24 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FRcf9EIi55AecZr%2BDsL6NIX1Xvq7nA%2BTf0iZfv9A%2B0t1pdWsZnepRe0ogGrby7DAZt4bSVoKorPWHHixFl9vzXAVOLxHZ%2BFjS%2BCCrIgSgnJwT5%2By6o9iTpNZjWyf0aSLt0cNurB3fgQY\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "vtt",
+      "mime_type": "text/vtt",
+      "extension": "vtt",
+      "all_extensions": [
+        "vtt",
+        "webvtt"
+      ],
+      "description": "Web Video Text Tracks",
+      "confidence": 0.9999496936798096,
+      "is_text": true,
+      "group": "text"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

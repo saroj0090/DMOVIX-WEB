@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "index": 194,
+    "unique_id": "6548.612_cb304753",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/chunks/6X3oDY-_2.js",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946781.067793,
+      "response_received_unix": 1795946781.067868,
+      "loading_finished_unix": 1795946781.0678859,
+      "duration_ms": 0.08
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://search.brave.com",
+      "Referer": "https://search.brave.com/"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-max-age": "31536000",
+      "content-encoding": "br",
+      "x-amz-version-id": "1VqIFu7x9JT7qASaprrL0uCcKFI2NCev",
+      "age": "176859",
+      "etag": "W/\"e811989de6f1660a8b149d249e0a0635\"",
+      "access-control-allow-methods": "GET, HEAD",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "GhMw-6dEqW6qzqV603gmrtiPXcCdBdM4T4i35SihZ20HVf1nOejfzQ==",
+      "date": "Fri, 27 Nov 2026 08:58:22 GMT",
+      "content-type": "text/javascript",
+      "last-modified": "Fri, 27 Nov 2026 08:55:22 GMT",
+      "vary": "Origin,Access-Control-Request-Headers,Access-Control-Request-Method,Accept-Encoding",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 a04d8c955face1abd64ecddf6ae1e006.cloudfront.net (CloudFront)",
+      "access-control-allow-origin": "*",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "javascript",
+      "mime_type": "application/javascript",
+      "extension": "js",
+      "all_extensions": [
+        "js",
+        "mjs",
+        "cjs"
+      ],
+      "description": "JavaScript source",
+      "confidence": 0.998383641242981,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "index": 19,
+    "unique_id": "29876.67_295a27d1",
+    "method": "GET",
+    "url": "https://api.themoviedb.org/3/trending/movie/week?api_key=804c35948aae79949ce52b181d6fb412&language=en-US&page=1",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946832.9539285,
+      "response_received_unix": 1795946833.6688664,
+      "loading_finished_unix": 1795946833.6647353,
+      "duration_ms": 714.94
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-expose-headers": "*",
+      "content-encoding": "gzip",
+      "etag": "W/\"ccc452678bc4b9f7adabc2251809f95a8b0f8a7e69cd939c40512a558385ca77\"",
+      "x-gateway-cache-status": "HIT",
+      "age": "26",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "UrD7QtiXwG14wtwPqwe9KiNYfEOFHnVwV-a1h6aqeEI5mL3Yliu9Qw==",
+      "date": "Sun, 29 Nov 2026 10:06:47 GMT",
+      "content-type": "application/json;charset=utf-8",
+      "cache-control": "public, max-age=110",
+      "via": "1.1 338ce8ab593fad90ead59f95cfe82d40.cloudfront.net (CloudFront)",
+      "access-control-allow-origin": "*",
+      "x-task-id": "18c610fbcc10435a8e496697d701f766",
+      "x-az": "us-east-1b",
+      "x-amz-cf-pop": "MRS53-P4",
+      "server": "openresty"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "txt",
+      "mime_type": "text/plain",
+      "extension": "txt",
+      "all_extensions": [
+        "txt"
+      ],
+      "description": "Generic text document",
+      "confidence": 0.4614654779434204,
+      "is_text": true,
+      "group": "text"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

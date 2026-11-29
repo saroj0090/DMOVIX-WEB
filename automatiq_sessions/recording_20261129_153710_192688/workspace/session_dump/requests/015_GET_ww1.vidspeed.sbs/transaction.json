@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "index": 15,
+    "unique_id": "A6FDE6EAC7F2B179A9CD1E0A9888302E_70780a82",
+    "method": "GET",
+    "url": "https://ww1.vidspeed.sbs/embed/movie/533535",
+    "status": 0,
+    "redirected": true,
+    "redirected_to_url": "https://ww1.vidspeed.sbs/embed/movie/533535/",
+    "timing": {
+      "request_sent_unix": 1795946833.3293533,
+      "response_received_unix": null,
+      "loading_finished_unix": null,
+      "duration_ms": null
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Upgrade-Insecure-Requests": "1",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Windows\""
+    },
+    "cookies_sent": [
+      "_ga",
+      "_ga_74RVPPE7BR"
+    ],
+    "cookies_sent_detailed": [
+      {
+        "cookie": {
+          "name": "_ga_74RVPPE7BR",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.029433
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga",
+          "value": "GA1.1.1964440633.1795946833",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 30,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.030307
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      }
+    ],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "age": "1508",
+      "cache-control": "max-age=28800, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620cddd2964d746-MRS",
+      "content-security-policy": "default-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; img-src 'self' data: blob: https://image.tmdb.org https://secure.gravatar.com; connect-src 'self' https://api.themoviedb.org https://*.workers.dev wss://*.workers.dev blob: https:; media-src 'self' blob: data: https: http:; frame-src *; worker-src 'self' blob:; frame-ancestors *; base-uri 'self'; object-src 'none'",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "location": "https://ww1.vidspeed.sbs/embed/movie/533535/",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "permissions-policy": "geolocation=(), microphone=(), camera=()",
+      "pragma": "no-cache",
+      "priority": "u=0,i",
+      "referrer-policy": "strict-origin-when-cross-origin\nsame-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6nahRSeUhjlQ%2Bn%2B5HTkJMg4JK5cluuo2WyHY5EPlYfN%2BQpp2BDOYgWpCXkJTN2glg8CBNe3Nmarrx9pjCEIaol4MThLw7AaiM7GPTSFdAG343Y3z1bbsgvQD3Zi8kVZYsxdL\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfCacheStatus;desc=\"HIT\"\ncfEdge;dur=19,cfOrigin;dur=0\ncfExtPri",
+      "x-cache-age": "64042",
+      "x-cache-lifetime": "86400",
+      "x-cache-tags": "2350,2350-post-1",
+      "x-litespeed-cache-control": "no-cache",
+      "x-page-speed": "1",
+      "x-redirect-by": "WordPress"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

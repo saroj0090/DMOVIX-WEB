@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "index": 62,
+    "unique_id": "29876.212_7c912b98",
+    "method": "GET",
+    "url": "https://qqqcdn.cloud/subtitles/fs/token/1g5jdcp.json",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947095.3345335,
+      "response_received_unix": 1795947095.9815395,
+      "loading_finished_unix": 1795947095.9806235,
+      "duration_ms": 647.01
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-headers": "Origin, Content-Type, Accept, Authorization",
+      "access-control-allow-methods": "GET, POST, OPTIONS",
+      "access-control-allow-origin": "*",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cf-cache-status": "DYNAMIC",
+      "cf-ray": "a620d4449eaa74cb-MRS",
+      "content-encoding": "br",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Sun, 29 Nov 2026 10:11:35 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2Bh2IJgKfsUwixl9yoiX8BI%2FOrlevRudyQf%2FVBT0kIDIuNxKbaHVyFlFQEyhs9zQhnEB1bdTu%2ByD%2BevPMVksApbnB2ao5pPtZzV8P1ICretD5eO9ctNiYM4YaouoSez8%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "accept-encoding",
+      "x-powered-by": "PHP/8.4.28, PleskLin"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "json",
+      "mime_type": "application/json",
+      "extension": "json",
+      "all_extensions": [
+        "json"
+      ],
+      "description": "JSON document",
+      "confidence": 0.9989572763442993,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "index": 8,
+    "unique_id": "29876.29_0cb09ce3",
+    "method": "GET",
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946832.6558883,
+      "response_received_unix": 1795946832.9929154,
+      "loading_finished_unix": 1795946833.0641553,
+      "duration_ms": 337.03
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://vidspeed.sbs",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://fonts.googleapis.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "age": "527159",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "cache-control": "public, max-age=31536000",
+      "content-length": "48256",
+      "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+      "content-type": "font/woff2",
+      "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Mon, 23 Nov 2026 07:41:13 GMT",
+      "expires": "Tue, 23 Nov 2027 07:41:13 GMT",
+      "last-modified": "Tue, 09 Sep 2025 18:33:53 GMT",
+      "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+      "server": "sffe",
+      "timing-allow-origin": "*",
+      "x-content-type-options": "nosniff",
+      "x-xss-protection": "0"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "woff2",
+      "mime_type": "font/woff2",
+      "extension": "woff2",
+      "all_extensions": [
+        "woff2"
+      ],
+      "description": "Web Open Font Format v2",
+      "confidence": 0.9982086420059204,
+      "is_text": false,
+      "group": "font"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "index": 28,
+    "unique_id": "29876.145_fb307d6c",
+    "method": "GET",
+    "url": "https://ww1.vidspeed.sbs/wp-content/themes/futuristicstream-pro-v2_22_55_stable/assets/js/mylist.js?ver=2.22.55",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946833.8384733,
+      "response_received_unix": 1795946834.0396705,
+      "loading_finished_unix": 1795946834.0362604,
+      "duration_ms": 201.2
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://ww1.vidspeed.sbs/embed/movie/533535/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [
+      "_ga",
+      "_ga_74RVPPE7BR",
+      "_ga_LDDVXBKXW5"
+    ],
+    "cookies_sent_detailed": [
+      {
+        "cookie": {
+          "name": "_ga_74RVPPE7BR",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.029433
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga",
+          "value": "GA1.1.1964440633.1795946833",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 30,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384716
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga_LDDVXBKXW5",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384095
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      }
+    ],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "age": "16299",
+      "cache-control": "max-age=315360000, s-maxage=10",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620cddf6b6bd746-MRS",
+      "content-encoding": "br",
+      "content-type": "application/javascript",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "etag": "\"6b067113-4109\"",
+      "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i=?0",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=t1dJjBX5b2pOanY98P0xqHk%2BMFEnk9HvDzA4sn3IqfNfTF4VS8EAsj%2Fz%2FMA5rMC%2Fq6OvOY0XXNjVv8LgfCFtnbn9y6I5A7gQTdxCLfWSdTCe1YVuiHtIzwU4JCfEYItCHFka\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "Accept-Encoding"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "txt",
+      "mime_type": "text/plain",
+      "extension": "txt",
+      "all_extensions": [
+        "txt"
+      ],
+      "description": "Generic text document",
+      "confidence": 0.3058845102787018,
+      "is_text": true,
+      "group": "text"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

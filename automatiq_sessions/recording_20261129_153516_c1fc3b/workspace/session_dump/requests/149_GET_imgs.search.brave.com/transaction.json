@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "index": 149,
+    "unique_id": "6548.414_0bf450a3",
+    "method": "GET",
+    "url": "https://imgs.search.brave.com/cdp0exzgkbiVt5WfA7Ec8CKKOigb7YAxmgbxdwNhbjg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pczEt/c3NsLm16c3RhdGlj/LmNvbS9pbWFnZS90/aHVtYi9NdXNpYzIx/MS92NC9iMS8yNi9l/My9iMTI2ZTM0Zi1h/YjViLTkwYTQtODVm/YS04NDc2ZTI5NDlj/ZGYvYXJ0d29yay5q/cGcvNDg2eDQ4NmJi/LnBuZw",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946780.899477,
+      "response_received_unix": 1795946780.899539,
+      "loading_finished_unix": 1795946780.899555,
+      "duration_ms": 0.06
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Referer": "https://search.brave.com/"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "x-request-id": "MwgkGO3cIENogoPpgqoBj",
+      "age": "2231245",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "2eyKya32fRO-eLAq3bec3n04vEMTIIAH3R_23t-TtmtMddwxPMuQcQ==",
+      "date": "Tue, 03 Nov 2026 14:18:36 GMT",
+      "content-type": "image/webp",
+      "vary": "Accept, Origin",
+      "content-disposition": "inline; filename=\"486x486bb.webp\"",
+      "x-frame-options": "DENY",
+      "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox, sandbox",
+      "cache-control": "max-age=2592000, public",
+      "via": "1.1 d09c5b9f0ed9f1b6b50d896f134016f4.cloudfront.net (CloudFront)",
+      "content-length": "3218",
+      "x-amz-cf-pop": "BLR50-P3",
+      "server": "nginx"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "webp",
+      "mime_type": "image/webp",
+      "extension": "webp",
+      "all_extensions": [
+        "webp"
+      ],
+      "description": "WebP media file",
+      "confidence": 0.9993595480918884,
+      "is_text": false,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

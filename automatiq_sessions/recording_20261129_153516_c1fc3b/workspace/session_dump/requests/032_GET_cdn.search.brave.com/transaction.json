@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "index": 32,
+    "unique_id": "6548.184_1f32804b",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/favicon.D8QUkFNh.ico",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946761.420431,
+      "response_received_unix": 1795946761.4815428,
+      "loading_finished_unix": 1795946761.7706978,
+      "duration_ms": 61.11
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "accept-ranges": "bytes",
+      "age": "9944981",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-length": "13262",
+      "content-security-policy": "sandbox",
+      "content-type": "image/vnd.microsoft.icon",
+      "cross-origin-opener-policy": "same-origin",
+      "date": "Thu, 06 Aug 2026 07:36:21 GMT",
+      "etag": "\"497cd8907e426e49d6257ed0eb7e166f\"",
+      "last-modified": "Wed, 05 Aug 2026 13:21:57 GMT",
+      "server": "AmazonS3",
+      "vary": "Origin",
+      "via": "1.1 b76856b4c353f872f6e40939a077ee2e.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "OhVLvg9LUPOS_VjoHFMJPj9p12Ejdn4Surgvm5TxnZCnoJMvNVxKBQ==",
+      "x-amz-cf-pop": "BLR50-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-version-id": "5mPAz3vwIHYG0FXIVyLzUiV6lJdwsEhB",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "ico",
+      "mime_type": "image/vnd.microsoft.icon",
+      "extension": "ico",
+      "all_extensions": [
+        "ico"
+      ],
+      "description": "MS Windows icon resource",
+      "confidence": 0.995053231716156,
+      "is_text": false,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "session": {
+    "recording_started": "2026-11-29T10:05:17.451+00:00",
+    "recording_ended": "2026-11-29T10:07:01.470+00:00",
+    "duration_seconds": 104.02,
+    "total_requests": 225,
+    "completed_requests": 265,
+    "failed_requests": 3,
+    "incomplete_requests": 8,
+    "total_actions": 2,
+    "blocked_by_blocklist": 0,
+    "timestamp_format": "ISO 8601 (YYYY-MM-DDTHH:MM:SS.sssZ)",
+    "timezone": "UTC",
+    "body_capture_stats": {
+      "success": 262,
+      "from_stream": 0,
+      "failed": 3,
+      "skip_redirect": 0,
+      "skip_no_content": 0,
+      "skip_cached": 0
+    },
+    "websocket_stats": {
+      "connections": 0,
+      "frames_sent": 0,
+      "frames_received": 0,
+      "frames_skipped": 0,
+      "blocked_by_blocklist": 0
+    },
+    "session_crashed": false,
+    "crash_timestamp": null,
+    "crash_error": null
+  },
+  "session_flow": [
+    {
+      "timestamp_iso": "2026-11-29T10:06:05.114+00:00",
+      "timestamp_unix": 1795946765.1143053,
+      "summary": "Error: Could not analyze clip."
+    }
+  ],
+  "statistics": {
+    "total_requests": 225,
+    "total_actions": 2,
+    "methods": {
+      "GET": 274,
+      "POST": 2
+    },
+    "domains": {
+      "nxsha.space": 1,
+      "search.brave.com": 8,
+      "cdn.search.brave.com": 243,
+      "imgs.search.brave.com": 22,
+      "web.nxsha.app": 1,
+      "nxsha.app": 1
+    },
+    "status_codes": {
+      "200": 273
+    },
+    "with_auth": 0,
+    "with_cookies": 0,
+    "content_detection": {
+      "request_detected": 2,
+      "response_detected": 258,
+      "mismatches": 211
+    },
+    "websockets": {
+      "connections": 0,
+      "frames": 0,
+      "skipped": 0
+    }
+  }
+}

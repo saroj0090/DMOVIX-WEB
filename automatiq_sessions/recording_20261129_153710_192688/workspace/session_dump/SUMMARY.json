@@ -1,0 +1,81 @@
+{
+  "session": {
+    "recording_started": "2026-11-29T10:07:11.650+00:00",
+    "recording_ended": "2026-11-29T10:12:53.728+00:00",
+    "duration_seconds": 342.08,
+    "total_requests": 117,
+    "completed_requests": 135,
+    "failed_requests": 1,
+    "incomplete_requests": 5,
+    "total_actions": 2,
+    "blocked_by_blocklist": 0,
+    "timestamp_format": "ISO 8601 (YYYY-MM-DDTHH:MM:SS.sssZ)",
+    "timezone": "UTC",
+    "body_capture_stats": {
+      "success": 129,
+      "from_stream": 0,
+      "failed": 0,
+      "skip_redirect": 0,
+      "skip_no_content": 3,
+      "skip_cached": 0
+    },
+    "websocket_stats": {
+      "connections": 0,
+      "frames_sent": 0,
+      "frames_received": 0,
+      "frames_skipped": 0,
+      "blocked_by_blocklist": 0
+    },
+    "session_crashed": false,
+    "crash_timestamp": null,
+    "crash_error": null
+  },
+  "session_flow": [
+    {
+      "timestamp_iso": "2026-11-29T10:11:33.847+00:00",
+      "timestamp_unix": 1795947093.847303,
+      "summary": "Error: Could not analyze clip."
+    }
+  ],
+  "statistics": {
+    "total_requests": 117,
+    "total_actions": 2,
+    "methods": {
+      "GET": 134,
+      "POST": 7
+    },
+    "domains": {
+      "vidspeed.sbs": 9,
+      "fonts.googleapis.com": 4,
+      "www.googletagmanager.com": 2,
+      "fonts.gstatic.com": 3,
+      "www.google-analytics.com": 2,
+      "ww1.vidspeed.sbs": 25,
+      "api.themoviedb.org": 6,
+      "static.cloudflareinsights.com": 1,
+      "image.tmdb.org": 10,
+      "kaembed.net": 1,
+      "cno.to": 2,
+      "qqqcdn.cloud": 1,
+      "yapgrid.com": 3,
+      "cookiebakers23blog.xyz": 69
+    },
+    "status_codes": {
+      "200": 129,
+      "204": 3,
+      "404": 2
+    },
+    "with_auth": 0,
+    "with_cookies": 28,
+    "content_detection": {
+      "request_detected": 5,
+      "response_detected": 128,
+      "mismatches": 76
+    },
+    "websockets": {
+      "connections": 0,
+      "frames": 0,
+      "skipped": 0
+    }
+  }
+}

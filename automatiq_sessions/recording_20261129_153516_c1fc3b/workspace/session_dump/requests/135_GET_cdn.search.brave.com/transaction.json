@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "index": 135,
+    "unique_id": "6548.381_e2fb3522",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/inter-latin-wght-normal.Dx4kXJAl.woff2",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946780.8685338,
+      "response_received_unix": 1795946780.8686368,
+      "loading_finished_unix": 1795946780.868666,
+      "duration_ms": 0.1
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://search.brave.com",
+      "Referer": "https://search.brave.com/"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-max-age": "31536000",
+      "etag": "\"260c81a4759baf163c025001c4f27872\"",
+      "x-amz-version-id": "8HOrNFSzww3EVGfAFYQG1n1bggoQrj.Y",
+      "age": "27431009",
+      "access-control-allow-methods": "GET, HEAD",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "b0dfL0Z-cyCxyPUpagnuuzhkwc0JB9jCB-3sazpva0X9dD9z5RIqDg==",
+      "date": "Thu, 15 Jan 2026 22:22:31 GMT",
+      "content-type": "font/woff2",
+      "last-modified": "Thu, 18 Sep 2025 06:59:01 GMT",
+      "vary": "Origin,Access-Control-Request-Headers,Access-Control-Request-Method",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 258dae00745f74ffb9f4d3e7381b7212.cloudfront.net (CloudFront)",
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "content-length": "48256",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,1 @@
+import{o as e}from"./BnHfcX54.js";var t=()=>()=>{e(`root:layout`)},n=()=>({result:e})=>{e.type===`redirect`?window.location.href===e.location?window.location.reload():window.location.href=e.location:window.location.reload()};export{n,t};

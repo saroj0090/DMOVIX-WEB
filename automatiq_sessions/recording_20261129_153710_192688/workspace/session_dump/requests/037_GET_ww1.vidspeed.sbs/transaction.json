@@ -1,0 +1,116 @@
+{
+  "metadata": {
+    "index": 37,
+    "unique_id": "29876.196_5b7f2e4a",
+    "method": "GET",
+    "url": "https://ww1.vidspeed.sbs/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a620cdde4a6bd746",
+    "status": 0,
+    "redirected": true,
+    "redirected_to_url": "https://ww1.vidspeed.sbs/cdn-cgi/challenge-platform/h/g/scripts/jsd/b9d4778be3d9/main.js?ray=a620cdde4a6bd746",
+    "timing": {
+      "request_sent_unix": 1795946834.4694934,
+      "response_received_unix": null,
+      "loading_finished_unix": null,
+      "duration_ms": null
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [
+      "_ga",
+      "_ga_74RVPPE7BR",
+      "_ga_LDDVXBKXW5"
+    ],
+    "cookies_sent_detailed": [
+      {
+        "cookie": {
+          "name": "_ga_74RVPPE7BR",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.029433
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga",
+          "value": "GA1.1.1964440633.1795946833",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 30,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384716
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga_LDDVXBKXW5",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384095
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      }
+    ],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "max-age=300, stale-if-error=10800, stale-while-revalidate=10800, public",
+      "cf-ray": "a620cde36facd746-MRS",
+      "content-length": "0",
+      "cross-origin-opener-policy": "same-origin",
+      "date": "Sun, 29 Nov 2026 10:07:14 GMT",
+      "location": "/cdn-cgi/challenge-platform/h/g/scripts/jsd/b9d4778be3d9/main.js?ray=a620cdde4a6bd746",
+      "priority": "u=3,i=?0",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

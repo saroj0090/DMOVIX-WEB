@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "index": 52,
+    "unique_id": "29876.200_15fd39ab",
+    "method": "POST",
+    "url": "https://ww1.vidspeed.sbs/cdn-cgi/rum?",
+    "status": 204,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946835.5808914,
+      "response_received_unix": 1795946835.8595495,
+      "loading_finished_unix": 1795946835.8575354,
+      "duration_ms": 278.66
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://ww1.vidspeed.sbs/embed/movie/533535/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "content-type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [
+      "_ga",
+      "_ga_74RVPPE7BR",
+      "_ga_LDDVXBKXW5",
+      "cf_clearance"
+    ],
+    "cookies_sent_detailed": [
+      {
+        "cookie": {
+          "name": "_ga_74RVPPE7BR",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.029433
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga",
+          "value": "GA1.1.1964440633.1795946833",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 30,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384716
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga_LDDVXBKXW5",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384095
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "cf_clearance",
+          "value": "CleKOKN0ba2TuhMHMPOypgchLcBggO1Wo6BhGe0EiCGNErT5Rfg9LgKYrZuJFa_mLHJEckkg4xtG0xlb68GkRPZRSfTQWZHQ01N3549bYuf0cmgjeX2OwlG2NXRHAAHHtZQkwatppJ3Y0cuS9Gg4jz6r34jBQ3cYvgZvg1cNCiJt1OLai-HRFuvOHLQp1Dam9X1sc2d0NHlKtYh41c61fcMsR7LxWinB6fqHx9w_ODMrCdBVzHqlHaoWv__jN-r8ogqDGpvumwlJ9VK_V8-fWY_625ba1LVTqiYOHndYULBppA2-REE",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 319,
+          "httpOnly": true,
+          "secure": true,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498835.04795,
+          "sameSite": "None",
+          "partitionKey": {
+            "topLevelSite": "https://vidspeed.sbs",
+            "hasCrossSiteAncestor": false
+          }
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      }
+    ],
+    "content_detection": {
+      "label": "json",
+      "mime_type": "application/json",
+      "extension": "json",
+      "all_extensions": [
+        "json"
+      ],
+      "description": "JSON document",
+      "confidence": 0.988081693649292,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_payload": true
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-credentials": "true",
+      "access-control-allow-methods": "POST,OPTIONS",
+      "access-control-allow-origin": "https://ww1.vidspeed.sbs",
+      "access-control-max-age": "86400",
+      "cf-ray": "a620cdeaedead746-MRS",
+      "content-type": "text/plain",
+      "date": "Sun, 29 Nov 2026 10:07:15 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wKCqaHG58Dg9KdYON2PUrGHuwuNnxOX9O7vmnxBI1q4ak1KqypGJHro8WTSY2L5AZFw0z83XXh2%2FVQXj8u%2FujWRDYxPWtbAZ81QSXBXFiQ4nD%2Fk%2FRs6Cc3w3MlufXzIRH6O0\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "Origin"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

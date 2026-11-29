@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "index": 23,
+    "unique_id": "29876.139_9d9d657b",
+    "method": "GET",
+    "url": "https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946833.8377805,
+      "response_received_unix": 1795946833.9579854,
+      "loading_finished_unix": 1795946833.9567354,
+      "duration_ms": 120.2
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "cache-control": "private, max-age=86400, stale-while-revalidate=604800",
+      "content-encoding": "gzip",
+      "content-type": "text/css; charset=utf-8",
+      "cross-origin-opener-policy": "same-origin-allow-popups",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "expires": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "last-modified": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "link": "<https://fonts.gstatic.com>; rel=preconnect; crossorigin",
+      "server": "ESF",
+      "strict-transport-security": "max-age=31536000",
+      "timing-allow-origin": "*",
+      "vary": "Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-xss-protection": "0"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "css",
+      "mime_type": "text/css",
+      "extension": "css",
+      "all_extensions": [
+        "css"
+      ],
+      "description": "CSS source",
+      "confidence": 0.9452561736106873,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

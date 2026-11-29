@@ -1,0 +1,1 @@
+var e=e=>{let t=[...e];return t.length>100?`${t.slice(0,100).join(``)}...`:e},t=e=>e.endsWith(`...`)&&[...e].length===103;export{e as n,t};

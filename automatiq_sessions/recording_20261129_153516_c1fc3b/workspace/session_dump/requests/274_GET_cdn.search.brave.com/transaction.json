@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "index": 274,
+    "unique_id": "6548.618_bad5b9e4",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/chunks/CrY2sQLk.js",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946781.0706859,
+      "response_received_unix": 1795946781.223528,
+      "loading_finished_unix": null,
+      "duration_ms": 152.84
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://search.brave.com",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-methods": "GET, HEAD",
+      "access-control-allow-origin": "*",
+      "access-control-max-age": "31536000",
+      "age": "176879",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-encoding": "br",
+      "content-security-policy": "sandbox",
+      "content-type": "text/javascript",
+      "cross-origin-opener-policy": "same-origin",
+      "date": "Fri, 27 Nov 2026 08:58:22 GMT",
+      "etag": "W/\"3375e83128f499cdabd8b75645db4589\"",
+      "last-modified": "Fri, 27 Nov 2026 08:55:34 GMT",
+      "server": "AmazonS3",
+      "vary": "Origin,Access-Control-Request-Headers,Access-Control-Request-Method,Accept-Encoding",
+      "via": "1.1 a04d8c955face1abd64ecddf6ae1e006.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "33rnMOVlRZsPqBsQCuIsRIbDxdaRh3WplPRHivfo6JQ0tcwS5oSZxQ==",
+      "x-amz-cf-pop": "BLR50-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-version-id": "dy8IuS2VDmA4YEbEMOp2b3noisZ4xqTj",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "index": 267,
+    "unique_id": "2E09A9B7B98985C5A05DC2C9C6AF9AB4_3c1f3132",
+    "method": "GET",
+    "url": "https://nxsha.app/",
+    "status": null,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946783.6317909,
+      "response_received_unix": null,
+      "loading_finished_unix": null,
+      "duration_ms": null
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Referer": "https://search.brave.com/",
+      "Upgrade-Insecure-Requests": "1",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Windows\""
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {},
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,1 @@
+import{r as e}from"./UUxKVx1Z.js";import"./CVl4spbQ.js";import{t}from"./CoTjxR1D.js";var n=t(()=>({data:e.data,error:e.error,form:e.form,params:e.params,route:e.route,shallow:e.shallow,state:e.state,status:e.status,url:e.url}));export{n as t};

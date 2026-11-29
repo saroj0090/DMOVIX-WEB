@@ -1,0 +1,1 @@
+function e(e){return e}function t(e){return e<.5?4*e*e*e:.5*(2*e-2)**3+1}function n(e){return e*e*e}function r(e){let t=e-1;return t*t*t+1}export{e as i,t as n,r,n as t};

@@ -1,0 +1,46 @@
+[
+  {
+    "timestamp": 1795946653.733951,
+    "timestamp_iso": "2026-11-29T10:04:13.733+00:00",
+    "event_type": "network_request",
+    "method": "GET",
+    "url": "https://nxsha.sha/",
+    "status": -1,
+    "folder": "requests/000_GET_nxsha.sha",
+    "redirected": false,
+    "redirected_to_url": null
+  },
+  {
+    "timestamp": 1795946654.9985955,
+    "timestamp_iso": "2026-11-29T10:04:14.998+00:00",
+    "event_type": "network_request",
+    "method": "GET",
+    "url": "https://nxsha.sha/",
+    "status": -1,
+    "folder": "requests/001_GET_nxsha.sha",
+    "redirected": false,
+    "redirected_to_url": null
+  },
+  {
+    "timestamp": 1795946660.1922874,
+    "timestamp_iso": "2026-11-29T10:04:20.192+00:00",
+    "event_type": "network_request",
+    "method": "GET",
+    "url": "https://nxsha.sha/",
+    "status": -1,
+    "folder": "requests/002_GET_nxsha.sha",
+    "redirected": false,
+    "redirected_to_url": null
+  },
+  {
+    "timestamp": 1795946690.8138034,
+    "timestamp_iso": "2026-11-29T10:04:50.813+00:00",
+    "event_type": "network_request",
+    "method": "GET",
+    "url": "https://nxsha.sha/",
+    "status": -1,
+    "folder": "requests/003_GET_nxsha.sha",
+    "redirected": false,
+    "redirected_to_url": null
+  }
+]

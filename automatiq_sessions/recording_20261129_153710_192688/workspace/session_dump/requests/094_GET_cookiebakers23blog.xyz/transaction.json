@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "index": 94,
+    "unique_id": "29876.245_f854e7ae",
+    "method": "GET",
+    "url": "https://cookiebakers23blog.xyz/play/68a057006cb717e1/v1080/seg_00010.ts",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947102.7213213,
+      "response_received_unix": 1795947102.9509554,
+      "loading_finished_unix": 1795947103.0786715,
+      "duration_ms": 229.63
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "access-control-expose-headers": "X-Content-Duration, X-Stream-Complete",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620d46ffe53e1a0-MRS",
+      "content-length": "1159968",
+      "content-type": "video/mp2t",
+      "date": "Sun, 29 Nov 2026 10:11:42 GMT",
+      "etag": "\"6a8096d5-11b320\"",
+      "last-modified": "Sat, 15 Aug 2026 16:41:57 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jMnKxYFlZHFT5goEsJQDACzqld9tn0MskSDMi9rG4ky%2FxBATkLJslOokKlA7pvc1o59j%2BTNqGW7I5qv5GIwKf7BhiLLSjGHDmupftyaklZ0y3ycX%2Fhnd8zgnslipr5oVZ%2BkuxRopu9d9\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "unknown",
+      "mime_type": "application/octet-stream",
+      "extension": "bin",
+      "all_extensions": [],
+      "description": "Unknown binary data",
+      "confidence": 0.9943280816078186,
+      "is_text": false,
+      "group": "unknown"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

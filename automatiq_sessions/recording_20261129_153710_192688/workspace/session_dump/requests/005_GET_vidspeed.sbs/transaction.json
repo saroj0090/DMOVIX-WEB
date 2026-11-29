@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "index": 5,
+    "unique_id": "578298993576A6D229938F22037A72F1_b80750da",
+    "method": "GET",
+    "url": "https://vidspeed.sbs/embed/movie/533535",
+    "status": 0,
+    "redirected": true,
+    "redirected_to_url": "https://vidspeed.sbs/embed/movie/533535/",
+    "timing": {
+      "request_sent_unix": 1795946832.6436393,
+      "response_received_unix": null,
+      "loading_finished_unix": null,
+      "duration_ms": null
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Upgrade-Insecure-Requests": "1",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Windows\""
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "age": "1508",
+      "cache-control": "max-age=28800, s-maxage=86400, no-transform",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620cdd7fd34d746-MRS",
+      "content-security-policy": "frame-ancestors *",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Sun, 29 Nov 2026 10:07:12 GMT",
+      "location": "https://vidspeed.sbs/embed/movie/533535/",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "pragma": "cache",
+      "priority": "u=0,i",
+      "referrer-policy": "same-origin\nsame-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EurmuDBoR4ymE5moYRSOMHl6UxqNmlZjW97%2F19ohZ85VhOTlnwUQOnsZ81a%2FOSep5bzC1vF4OHMqn3LrYQ47AucZ4l16ML81%2BDdISvhC20acCtUvQpWogaNY2KCLzi8%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfCacheStatus;desc=\"HIT\"\ncfEdge;dur=19,cfOrigin;dur=0\ncfExtPri",
+      "x-cache-age": "10717",
+      "x-cache-lifetime": "86400",
+      "x-cache-tags": "4cbf",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-page-speed": "1",
+      "x-permitted-cross-domain-policies": "master-only",
+      "x-redirect-by": "WordPress",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

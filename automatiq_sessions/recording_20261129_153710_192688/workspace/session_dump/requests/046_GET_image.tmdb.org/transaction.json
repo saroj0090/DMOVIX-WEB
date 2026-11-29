@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "index": 46,
+    "unique_id": "29876.111_de8910be",
+    "method": "GET",
+    "url": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946833.6765795,
+      "response_received_unix": 1795946835.0827725,
+      "loading_finished_unix": 1795946835.3249683,
+      "duration_ms": 1406.19
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "accept-ranges": "bytes",
+      "cache-control": "public, max-age=31919000",
+      "cdn-cache": "HIT",
+      "cdn-cachedat": "07/27/2026 15:28:12",
+      "cdn-edgestorageid": "1096",
+      "cdn-proxyver": "1.58",
+      "cdn-pullzone": "775336",
+      "cdn-requestcountrycode": "IN",
+      "cdn-requestid": "c516631d63069637092cf189913550b5",
+      "cdn-requestpullcode": "200",
+      "cdn-requestpullsuccess": "True",
+      "cdn-requesttime": "0",
+      "cdn-status": "200",
+      "content-length": "1240748",
+      "content-type": "image/webp",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "last-modified": "Sun, 26 Jul 2026 06:06:58 GMT",
+      "server": "BunnyCDN-SG1-1093",
+      "x-bo-compressionratio": "32.25%",
+      "x-bo-origindownloadtime": "209",
+      "x-bo-processingtime": "192",
+      "x-bo-server": "LA-292",
+      "x-bo-version": "1.0.80",
+      "x-downloadsize": "1831261"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "webp",
+      "mime_type": "image/webp",
+      "extension": "webp",
+      "all_extensions": [
+        "webp"
+      ],
+      "description": "WebP media file",
+      "confidence": 0.9994378685951233,
+      "is_text": false,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

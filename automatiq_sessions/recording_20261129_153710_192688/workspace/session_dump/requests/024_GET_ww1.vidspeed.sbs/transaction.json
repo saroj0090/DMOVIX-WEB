@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "index": 24,
+    "unique_id": "29876.141_c15746a8",
+    "method": "GET",
+    "url": "https://ww1.vidspeed.sbs/wp-content/themes/futuristicstream-pro-v2_22_55_stable/assets/css/futuristic.css?ver=2.22.55",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946833.8380253,
+      "response_received_unix": 1795946834.0249834,
+      "loading_finished_unix": 1795946834.0229864,
+      "duration_ms": 186.96
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://ww1.vidspeed.sbs/embed/movie/533535/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [
+      "_ga",
+      "_ga_74RVPPE7BR",
+      "_ga_LDDVXBKXW5"
+    ],
+    "cookies_sent_detailed": [
+      {
+        "cookie": {
+          "name": "_ga_74RVPPE7BR",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.029433
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga",
+          "value": "GA1.1.1964440633.1795946833",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 30,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384716
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      },
+      {
+        "cookie": {
+          "name": "_ga_LDDVXBKXW5",
+          "value": "GS2.1.s1795946833$o1$g0$t1795946833$j60$l0$h0",
+          "domain": ".vidspeed.sbs",
+          "path": "/",
+          "size": 59,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sourcePort": 443,
+          "expires": 1811498833.384095
+        },
+        "blockedReasons": [],
+        "exemptionReason": "None"
+      }
+    ],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "age": "16299",
+      "cache-control": "max-age=315359660",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620cddf5b64d746-MRS",
+      "content-encoding": "br",
+      "content-type": "text/css",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "etag": "W/\"PSA-aj-9p2bRlLbVQ\"",
+      "expires": "Sat, 22 Nov 2036 05:24:53 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=0,i=?0",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LAxxw2MEXn6jtQaJCWIFqe5AmVmhT8S8K154JmEaBZfwoVplqcr11QqCxcmNgdD4579%2FUnJQGapx8Yrx9E3qz2A29FhBJkRB8VDMe9NZrFYHmWSc9XWB0ov%2FeeNl%2BdHlQjGP\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "Accept-Encoding",
+      "x-original-content-length": "2635"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "css",
+      "mime_type": "text/css",
+      "extension": "css",
+      "all_extensions": [
+        "css"
+      ],
+      "description": "CSS source",
+      "confidence": 0.9902513027191162,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

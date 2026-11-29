@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "index": 4,
+    "unique_id": "6548.17_6c059de6",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/poprf_ristretto_wasm_bg.ol6aDA5t.wasm",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946760.8014328,
+      "response_received_unix": 1795946761.125479,
+      "loading_finished_unix": 1795946761.1319978,
+      "duration_ms": 324.05
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://search.brave.com",
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "Sec-Purpose": "prefetch",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-methods": "GET, HEAD",
+      "access-control-allow-origin": "*",
+      "access-control-max-age": "31536000",
+      "age": "1435243",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-encoding": "br",
+      "content-security-policy": "sandbox",
+      "content-type": "application/wasm",
+      "cross-origin-opener-policy": "same-origin",
+      "date": "Thu, 12 Nov 2026 19:25:18 GMT",
+      "etag": "W/\"ef219f32a96ee202a6dd9748d85225af\"",
+      "last-modified": "Thu, 12 Nov 2026 09:21:31 GMT",
+      "server": "AmazonS3",
+      "vary": "Accept-Encoding,Origin,Access-Control-Request-Headers,Access-Control-Request-Method",
+      "via": "1.1 258dae00745f74ffb9f4d3e7381b7212.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "ZmU_Co2TJrvhysCpEYeQ0J-fqLen4qEa-Z6qpAVkz8APZ59PI8kfZA==",
+      "x-amz-cf-pop": "BLR50-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-version-id": "6m.p6HS2kKWWKvpJYTTb.B62LinBhpo.",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

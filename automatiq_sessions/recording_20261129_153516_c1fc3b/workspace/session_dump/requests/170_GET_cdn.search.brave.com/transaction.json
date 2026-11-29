@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "index": 170,
+    "unique_id": "6548.586_6372f418",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/chunks/BTYzNjRg.js",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946781.0537639,
+      "response_received_unix": 1795946781.053835,
+      "loading_finished_unix": 1795946781.053854,
+      "duration_ms": 0.07
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://search.brave.com",
+      "Referer": "https://search.brave.com/"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-max-age": "31536000",
+      "etag": "\"ee94c1c213828ca4e46d7e3b42381ba5\"",
+      "x-amz-version-id": "2QowRblj4_T7Fb7DnJqSz86Zy_aYjVZe",
+      "age": "513832",
+      "access-control-allow-methods": "GET, HEAD",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "uVD6ols3gHWmPNEIk874GfhI-Bx2IPhtFeVfsvPiz997161piDskSQ==",
+      "date": "Mon, 23 Nov 2026 11:22:09 GMT",
+      "content-type": "text/javascript",
+      "last-modified": "Mon, 23 Nov 2026 11:18:25 GMT",
+      "vary": "Origin,Access-Control-Request-Headers,Access-Control-Request-Method",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 a04d8c955face1abd64ecddf6ae1e006.cloudfront.net (CloudFront)",
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "content-length": "39",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "javascript",
+      "mime_type": "application/javascript",
+      "extension": "js",
+      "all_extensions": [
+        "js",
+        "mjs",
+        "cjs"
+      ],
+      "description": "JavaScript source",
+      "confidence": 0.9394887685775757,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

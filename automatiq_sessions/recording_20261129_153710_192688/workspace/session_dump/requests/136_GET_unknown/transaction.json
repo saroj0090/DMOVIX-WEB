@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "index": 136,
+    "unique_id": "677EF3DB9EDD7093E67306078967F1F4_2b3d30b7",
+    "method": "GET",
+    "url": "blob:https://vidspeed.sbs/9aa7121c-a6ec-4704-b7d8-c3a9f91a8589",
+    "status": null,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946832.9518883,
+      "response_received_unix": null,
+      "loading_finished_unix": null,
+      "duration_ms": null
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Accept": "*/*"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {},
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

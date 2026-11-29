@@ -1,0 +1,1 @@
+var e=``+new URL(`../assets/brave-logo-small.Bdzj7Bzm.svg`,import.meta.url).href;export{e as t};

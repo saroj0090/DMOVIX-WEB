@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "index": 127,
+    "unique_id": "D04F4F8156F539389710010C7BDFF764_d5aa9b5d",
+    "method": "GET",
+    "url": "https://search.brave.com/go/v1",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946765.159148,
+      "response_received_unix": 1795946765.163372,
+      "loading_finished_unix": 1795946765.1624138,
+      "duration_ms": 4.22
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Referer": "https://search.brave.com/search?q=nxsha&source=desktop",
+      "Upgrade-Insecure-Requests": "1",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Windows\""
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "Content-Security-Policy": "default-src 'self' https://*.search.brave.com https://*.safesearch.brave.com; worker-src 'self' blob: https://cdn.search.brave.com; connect-src 'self' https://*.search.brave.com https://*.safesearch.brave.com https://search-ads-confirmation.brave.com https://search.anonymous.ads.brave.com https://ads-serve.brave.com https://payment.rewards.brave.com; font-src 'self' data: https://cdn.search.brave.com; img-src 'self' blob: data: https://*.search.brave.com https://*.safesearch.brave.com; manifest-src 'self' data: https://cdn.search.brave.com; object-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob: 'sha256-iM2x1IiKW2w0b2ptuwK55TfVj7JfgJB0b/MZda2wVDc=' 'sha256-hBjMHS0Tg6A/SSSJt5aIe45782ce9Dm6PGdU6PtpyF0=' 'sha256-Jb+FF7VnoMDkJDR079w1w113sPuWSulHAyCLwneG6uQ=' 'sha256-814SnTyn5ALg8TJXV+oyKfWuNiBuC4efTpUrmrxoOCg=' 'sha256-SmTwPjqn0XvcfrmE4x0RbrJTxpXaEf2fSzIn0kj7ckI=' 'sha256-d1dDypqZNlvvw7S73u6vZbvWfwqGGY0cgXENpwDs0Ak=' https://cdn.search.brave.com; script-src-attr 'self' 'unsafe-hashes' 'sha256-7dQwUgLau1NFCCGjfn9FsYptB6ZtWxJin6VohGIu20I='; style-src 'self' 'unsafe-inline' https://cdn.search.brave.com; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "private, max-age=3600",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Sun, 29 Nov 2026 10:06:00 GMT",
+      "etag": "W/\"mry9cj\"",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "via": "1.1 f0baf1369e301dc8f36cd909a541181e.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "NfebjBP5wGmapnwpKbuvqY6ARTIlTwwtUMA8E12145e_zxfDHHjOMg==",
+      "x-amz-cf-pop": "BLR50-P4",
+      "x-cache": "Miss from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-download-options": "noopen",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex, nofollow",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "html",
+      "mime_type": "text/html",
+      "extension": "html",
+      "all_extensions": [
+        "html",
+        "htm",
+        "xhtml",
+        "xht"
+      ],
+      "description": "HTML document",
+      "confidence": 0.9891561269760132,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

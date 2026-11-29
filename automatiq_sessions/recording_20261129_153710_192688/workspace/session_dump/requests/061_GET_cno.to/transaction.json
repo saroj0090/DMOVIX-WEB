@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "index": 61,
+    "unique_id": "29876.213_c6642545",
+    "method": "GET",
+    "url": "https://cno.to/api/s/21/movie/533535?v=3",
+    "status": 0,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947095.5521984,
+      "response_received_unix": null,
+      "loading_finished_unix": null,
+      "duration_ms": null
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "Accept": "application/json, text/plain, */*",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+      "cf-ray": "a620d444cc3cc84f-MRS",
+      "content-encoding": "zstd",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Sun, 29 Nov 2026 10:11:35 GMT",
+      "expires": "Thu, 01 Jan 1970 00:00:01 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "referrer-policy": "same-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5Gd7dgXsAlCVYNxtD2kRvoyz98jKSZMCm8qlghkOc1HXTyTu1MWEH0DQb7zWQY%2F6quAFa5PY%2BNPdGc0HExQcbhGviBhZ7VtcFeuV%2F8T9odnYy0e3moJQoYw%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "speculation-rules": "\"/cdn-cgi/speculation\"",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

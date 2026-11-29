@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "index": 146,
+    "unique_id": "6548.407_56ff952a",
+    "method": "GET",
+    "url": "https://imgs.search.brave.com/KgiSity1W7w-Ae5byEJzlVdBeoDr5Xn35-mcvSR8JYw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS85/eHAxWFdtSl9Xby9t/YXhyZXNkZWZhdWx0/LmpwZz9zcXA9LW9h/eW13RW1DSUFLRU5B/RjhxdUtxUU1hOEFF/Qi1BSC1DWUFDMEFX/S0Fnd0lBQkFCR0dV/Z1pTaGxNQTg9JmFt/cDtycz1BT240Q0xB/czlZdW5obUNadk5D/VVhZX2x4U293TFZm/dlZB",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946780.898648,
+      "response_received_unix": 1795946780.8987339,
+      "loading_finished_unix": 1795946780.898758,
+      "duration_ms": 0.09
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Origin": "https://search.brave.com",
+      "Referer": "https://search.brave.com/"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "x-request-id": "o3A1joJPeTVIvJIE-uPtV",
+      "age": "1144867",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "E-ROnGNmUg5fciftXr1b22BtNbZFYryxS6AF51yK5zdQ2v_sYcTBnw==",
+      "date": "Mon, 16 Nov 2026 04:04:54 GMT",
+      "content-type": "image/webp",
+      "vary": "Accept",
+      "content-disposition": "inline; filename=\"maxresdefault.webp\"",
+      "x-frame-options": "DENY",
+      "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox, sandbox",
+      "cache-control": "max-age=2592000, public",
+      "via": "1.1 fe15bae11448c68305d5c2131f011ff6.cloudfront.net (CloudFront)",
+      "access-control-allow-origin": "*",
+      "content-length": "1680",
+      "x-amz-cf-pop": "BLR50-P3",
+      "server": "nginx"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "webp",
+      "mime_type": "image/webp",
+      "extension": "webp",
+      "all_extensions": [
+        "webp"
+      ],
+      "description": "WebP media file",
+      "confidence": 0.9998319149017334,
+      "is_text": false,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

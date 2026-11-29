@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "index": 133,
+    "unique_id": "6548.319_09415d85",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/app.CjbUJIVs.css",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946765.522774,
+      "response_received_unix": 1795946765.522913,
+      "loading_finished_unix": 1795946765.522934,
+      "duration_ms": 0.14
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Referer": "https://search.brave.com/"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "content-encoding": "br",
+      "x-amz-version-id": "BvY_pNSPSCzBS1TR1c9bxMVamLiW6e7.",
+      "etag": "W/\"1108ec2cee9e7261cd9bb3534042b5ff\"",
+      "age": "176862",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "GlwkbVIicUqewtIZ-evLeT0t0oMku9jRSvVABb-EkxuHOt4bdnBW8A==",
+      "date": "Fri, 27 Nov 2026 08:58:18 GMT",
+      "content-type": "text/css",
+      "vary": "Origin,Accept-Encoding",
+      "last-modified": "Fri, 27 Nov 2026 08:55:22 GMT",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 e7bbc637cde2631c94064f4bd98406c8.cloudfront.net (CloudFront)",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "css",
+      "mime_type": "text/css",
+      "extension": "css",
+      "all_extensions": [
+        "css"
+      ],
+      "description": "CSS source",
+      "confidence": 0.9757153391838074,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

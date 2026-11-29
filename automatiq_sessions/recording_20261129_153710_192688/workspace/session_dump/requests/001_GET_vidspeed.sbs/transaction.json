@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "index": 1,
+    "unique_id": "29876.4_f6cdc41b",
+    "method": "GET",
+    "url": "https://vidspeed.sbs/wp-content/themes/vidzee-stream_v1.0.11/style.css?ver=1.0.11",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946832.2227652,
+      "response_received_unix": 1795946832.4401023,
+      "loading_finished_unix": 1795946832.4438074,
+      "duration_ms": 217.34
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://vidspeed.sbs/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "age": "76894",
+      "cache-control": "max-age=315360000, s-maxage=10, no-transform",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620cdd58b39d746-MRS",
+      "content-encoding": "br",
+      "content-type": "text/css",
+      "date": "Sun, 29 Nov 2026 10:07:12 GMT",
+      "etag": "W/\"6b027783-b6ea\"",
+      "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=0,i=?0",
+      "referrer-policy": "same-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=GS%2BXfscuLc%2FlFqSzfaoRd2lC2p4MZRL5jK%2BBl2PHuUSab%2FSpxD4ichNiArZp2CC1rwyZzU8sEe7r5Yc0uMe%2BZPu%2FUK3OFiC0LhQJTCiH4qQ9CqVgufwoobFVsKOlPpc%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri",
+      "vary": "Accept-Encoding",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-permitted-cross-domain-policies": "master-only",
+      "x-xss-protection": "1; mode=block"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "css",
+      "mime_type": "text/css",
+      "extension": "css",
+      "all_extensions": [
+        "css"
+      ],
+      "description": "CSS source",
+      "confidence": 0.9668717384338379,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

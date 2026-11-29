@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "index": 65,
+    "unique_id": "29876.215_914348ff",
+    "method": "GET",
+    "url": "https://cookiebakers23blog.xyz/play/68a057006cb717e1/master.m3u8",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947095.9910164,
+      "response_received_unix": 1795947096.8144174,
+      "loading_finished_unix": 1795947096.8091204,
+      "duration_ms": 823.4
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "access-control-expose-headers": "X-Content-Duration, X-Stream-Complete",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=14400",
+      "cf-cache-status": "REVALIDATED",
+      "cf-ray": "a620d4483fefe1a0-MRS",
+      "content-encoding": "zstd",
+      "content-type": "application/vnd.apple.mpegurl",
+      "date": "Sun, 29 Nov 2026 10:11:36 GMT",
+      "etag": "W/\"6a80fddc-2cf\"",
+      "last-modified": "Sun, 16 Aug 2026 00:01:32 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "priority": "u=1,i",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mdzYLJP1OXBgl%2ByESORPUODzTdGmV4GTVOXizKTVh8acrfvwUrueiabNK62WP%2FWofFJWB%2BW6PJ1RveLXvXwKDgHup02upZzY1u508iUc8%2FuDJbe5t6nNc%2F5%2B8QB3%2FjOBLkpTidfBI0p0\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfExtPri"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "m3u",
+      "mime_type": "text/plain",
+      "extension": "m3u8",
+      "all_extensions": [
+        "m3u8",
+        "m3u"
+      ],
+      "description": "M3U playlist",
+      "confidence": 0.9999988079071045,
+      "is_text": true,
+      "group": "application"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "index": 14,
+    "unique_id": "29876.78_253ee30a",
+    "method": "POST",
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-LDDVXBKXW5&gtm=45je6bh1v9249322938za208zb9285126877zd9285126877xf1&_p=1795946832238&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=1964440633.1795946833&frm=0&ngs=1&pscdl=noapi&rcb=12&sr=1280x800&uaa=x86&uab=64&uafvl=Chromium%3B158.0.0.0%7CNot.A%252FBrand%3B24.0.0.0%7CBrave%3B158.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385422~120469145~120469153~121246026~121246034&sid=1795946833&sct=1&seg=0&dl=https%3A%2F%2Fvidspeed.sbs%2F&dt=VidSpeed%20%7C%20Movie%20and%20TV%20Series%20API%20no%20ADS%20for%20FREE&en=page_view&_fv=1&_ss=1&_ee=1&tfd=1696",
+    "status": 204,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946833.3876534,
+      "response_received_unix": 1795946833.4801583,
+      "loading_finished_unix": 1795946833.4782305,
+      "duration_ms": 92.5
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-credentials": "true",
+      "access-control-allow-origin": "https://vidspeed.sbs",
+      "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+      "cache-control": "no-cache, no-store, must-revalidate",
+      "content-length": "0",
+      "content-security-policy-report-only": "script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/scaffolding/ascnsrsggc:143:0",
+      "content-type": "text/plain",
+      "cross-origin-opener-policy-report-only": "same-origin; report-to=ascnsrsggc:143:0",
+      "cross-origin-resource-policy": "cross-origin",
+      "date": "Sun, 29 Nov 2026 10:07:13 GMT",
+      "expires": "Fri, 01 Jan 1990 00:00:00 GMT",
+      "pragma": "no-cache",
+      "report-to": "{\"group\":\"ascnsrsggc:143:0\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/scaffolding/ascnsrsggc:143:0\"}],}",
+      "server": "Golfe2"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

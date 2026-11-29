@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "index": 16,
+    "unique_id": "29876.69_cfdbc155",
+    "method": "GET",
+    "url": "https://api.themoviedb.org/3/movie/top_rated?api_key=804c35948aae79949ce52b181d6fb412&language=en-US&page=1",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946832.9548054,
+      "response_received_unix": 1795946833.6630914,
+      "loading_finished_unix": 1795946833.6605215,
+      "duration_ms": 708.29
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-allow-origin": "*",
+      "access-control-expose-headers": "*",
+      "age": "12228",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=19756",
+      "content-encoding": "gzip",
+      "content-type": "application/json;charset=utf-8",
+      "date": "Sun, 29 Nov 2026 06:43:25 GMT",
+      "etag": "W/\"3af588ea6960d2f1c94f937e72f32515452d55e4f8f8ac390c2ad6fce70cde42\"",
+      "server": "openresty",
+      "via": "1.1 338ce8ab593fad90ead59f95cfe82d40.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "j4704uf9016h6OzbjcGdpoAOPbPHXN-Oa-c9PAdbNQaRQr6m0Zg0Lg==",
+      "x-amz-cf-pop": "MRS53-P4",
+      "x-az": "us-east-1b",
+      "x-cache": "Hit from cloudfront",
+      "x-gateway-cache-status": "HIT",
+      "x-task-id": "4fd0210b36d044dc8dac822887e199aa"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "json",
+      "mime_type": "application/json",
+      "extension": "json",
+      "all_extensions": [
+        "json"
+      ],
+      "description": "JSON document",
+      "confidence": 0.5135524868965149,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

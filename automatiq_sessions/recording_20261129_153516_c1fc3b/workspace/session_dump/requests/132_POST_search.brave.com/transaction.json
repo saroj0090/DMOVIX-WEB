@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "index": 132,
+    "unique_id": "6548.318_f3bd9ed2",
+    "method": "POST",
+    "url": "https://search.brave.com/api/urlkey",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946765.220593,
+      "response_received_unix": 1795946765.5063179,
+      "loading_finished_unix": 1795946765.50536,
+      "duration_ms": 285.72
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "Content-Type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": {
+      "label": "json",
+      "mime_type": "application/json",
+      "extension": "json",
+      "all_extensions": [
+        "json"
+      ],
+      "description": "JSON document",
+      "confidence": 0.9885427951812744,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_payload": true
+  },
+  "response": {
+    "headers": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "no-store",
+      "content-type": "application/json",
+      "date": "Sun, 29 Nov 2026 10:06:05 GMT",
+      "via": "1.1 d65e11554ad5b192d1f50f3ad4e882f4.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "J-JQ7Rn4BYd3zzw8cZlVg0_wK_ClUnde-lqWCQ-HZNIZYLcBYRGfzw==",
+      "x-amz-cf-pop": "BLR50-P4",
+      "x-cache": "Miss from cloudfront"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "json",
+      "mime_type": "application/json",
+      "extension": "json",
+      "all_extensions": [
+        "json"
+      ],
+      "description": "JSON document",
+      "confidence": 0.8508936166763306,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

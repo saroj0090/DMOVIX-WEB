@@ -1,0 +1,19 @@
+{
+  "name": "",
+  "short_name": "",
+  "icons": [
+    {
+      "src": "https://cdn.search.brave.com/serp/v1/static/brand/b0d88b240c2ab0ffd102efd8528ead15ae1127cbc6cdbcd92989b45bf18b69fe-web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn.search.brave.com/serp/v1/static/brand/fdcfd727c9ad2a3dbba8a516b395bfd5faa2e149e5d4593ee3adb086d3d1b551-web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "index": 15,
+    "unique_id": "6548.22_cd618751",
+    "method": "GET",
+    "url": "https://imgs.search.brave.com/U-eHNCapRHVNWWCVPPMTIvOofZULh0_A_FQKe8xTE4I/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvN2ZiNTU0M2Nj/MTFhZjRiYWViZDlk/MjJiMjBjMzFjMDRk/Y2IzYWI0MGI0MjVk/OGY5NzQzOGQ5NzQ5/NWJhMWI0NC93d3cu/cmVkZGl0LmNvbS8",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946761.339869,
+      "response_received_unix": 1795946761.562259,
+      "loading_finished_unix": 1795946761.559125,
+      "duration_ms": 222.39
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "age": "1662017",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "max-age=2592000, public",
+      "content-disposition": "inline; filename=\"image.webp\"",
+      "content-length": "1036",
+      "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox, sandbox",
+      "content-type": "image/webp",
+      "date": "Tue, 10 Nov 2026 04:25:44 GMT",
+      "server": "nginx",
+      "vary": "Accept, Origin",
+      "via": "1.1 d09c5b9f0ed9f1b6b50d896f134016f4.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "nOnVr7rBOz_xctsFQXxwrA3SPq3x0s_IwcZSrosgpSKa4X17lT9EUw==",
+      "x-amz-cf-pop": "BLR50-P3",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY",
+      "x-request-id": "aTyFrDxRiLbZRUQ5MR89D"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "webp",
+      "mime_type": "image/webp",
+      "extension": "webp",
+      "all_extensions": [
+        "webp"
+      ],
+      "description": "WebP media file",
+      "confidence": 0.9586819410324097,
+      "is_text": false,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

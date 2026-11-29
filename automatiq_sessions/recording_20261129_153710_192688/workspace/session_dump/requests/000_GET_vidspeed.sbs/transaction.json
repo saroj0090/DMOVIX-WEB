@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "index": 0,
+    "unique_id": "9F738E5849FC574D3C4ABA0008A7F7BD_da8e6202",
+    "method": "GET",
+    "url": "https://vidspeed.sbs/",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946831.693373,
+      "response_received_unix": 1795946832.213457,
+      "loading_finished_unix": 1795946832.2176774,
+      "duration_ms": 520.08
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Upgrade-Insecure-Requests": "1",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Windows\""
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "age": "1508",
+      "cache-control": "max-age=28800, no-transform",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a620cdd42a27d746-MRS",
+      "content-encoding": "br",
+      "content-security-policy": "frame-ancestors *",
+      "content-type": "text/html; charset=UTF-8",
+      "date": "Sun, 29 Nov 2026 10:07:12 GMT",
+      "last-modified": "Sun, 29 Nov 2026 09:42:03 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "pragma": "no-cache",
+      "priority": "u=0,i",
+      "referrer-policy": "same-origin\nsame-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8s55Z4bzD6jxdxK0wpj6os%2B9YFwPECRLOrN4AwuIb3sHAvFELs4qiNKKMSPBncJjeqAh7BWarEHqokLrKxe5krACSALQ%2BTgXoXSSO5ug8hZC8hDL%2FzGC3hufIg2M32s%3D\"}]}",
+      "server": "cloudflare",
+      "server-timing": "cfCacheStatus;desc=\"HIT\"\ncfEdge;dur=13,cfOrigin;dur=0\ncfExtPri",
+      "vary": "Accept-Encoding",
+      "x-cache-age": "9308",
+      "x-cache-lifetime": "86400",
+      "x-cache-tags": "4cbf",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-page-speed": "1",
+      "x-permitted-cross-domain-policies": "master-only",
+      "x-xss-protection": "1; mode=block",
+      "Content-Security-Policy": "frame-ancestors *"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "html",
+      "mime_type": "text/html",
+      "extension": "html",
+      "all_extensions": [
+        "html",
+        "htm",
+        "xhtml",
+        "xht"
+      ],
+      "description": "HTML document",
+      "confidence": 0.996995210647583,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

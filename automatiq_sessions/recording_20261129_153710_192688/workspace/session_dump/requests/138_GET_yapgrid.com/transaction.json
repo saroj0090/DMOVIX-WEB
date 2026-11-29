@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "index": 138,
+    "unique_id": "29876.216_553adfac",
+    "method": "GET",
+    "url": "https://yapgrid.com/player/api/castle?id=s1.3dBNb5tAEAbg_0KknEzN8rHLRkIVBGiJAzh8ODhyhdawBmKDMeCA-fWVfXBzSQ-RcsloDq_mMjPPv1lRZuBH3ib7_nJRvmvjsm6nBBCywYQgHqZAoISkcCMhLKGEh4JAebghMhJTOEU8Ny2qlA4xL6PL0p_GUBcNbRWAsIQlJGN4O6Mnh5RU8YusIt2xobfXpGRH88R1xzKRI3sh3s_qoYoPdvYQhR1IeUv3U_DrVXsCzQLD2JBOb8GeLUYkS9b9QRu3LwdY6awnDk2yHV_KzNmKb4mWKcr50XedkLbbUbYkbUcbZsLcGFFgC-GqOgc2YheG51uucydcJ37gGarNWo55p6mO_mzpwW9F4i418QzffQwDy3UUgHluAJzMTRzVNpQVc871illV3x_5q7A2yVCuP4clylcsCD_Akv6Llc8wNmGoPxXuQ8rt6cjOVGmeq_m8toT-qBuLXR8e1rygij5dvga-imMjKilIerrM5-ul69fmetn3JW95PmfKj-Oz1p-xmD9_AQ.krzQhf_yNu3eneonEdEXVR",
+    "status": 404,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795947096.6431205,
+      "response_received_unix": 1795947096.9505224,
+      "loading_finished_unix": null,
+      "duration_ms": 307.4
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "Connection": "keep-alive",
+      "Content-Type": "text/plain;charset=UTF-8",
+      "Date": "Sun, 29 Nov 2026 10:10:36 GMT",
+      "Server": "nginx/1.22.1",
+      "Transfer-Encoding": "chunked",
+      "X-Yapgrid-Player": "new",
+      "access-control-allow-headers": "Content-Type",
+      "access-control-allow-methods": "GET,POST,OPTIONS",
+      "access-control-allow-origin": "*",
+      "cache-control": "no-store",
+      "vary": "RSC, Next-Router-State-Tree, Next-Router-Prefetch"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": null,
+    "has_body": false,
+    "mime_mismatch": false
+  }
+}

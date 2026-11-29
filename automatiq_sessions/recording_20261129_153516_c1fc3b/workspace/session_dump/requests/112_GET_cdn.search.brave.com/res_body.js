@@ -1,0 +1,1 @@
+import{Ht as e,Tn as t,dt as n,fn as r,mt as i,ot as a,pn as o,pt as s,qt as c}from"./B61w12Bs.js";function l(l,u){o(u,!0);let d,f,p=(e,t)=>{d=t,f=u.key},m=()=>{let e=d;d=void 0,e?.()};e(()=>{u.key!==f&&m()});var h=i();n(c(h),{onerror:p,failed:e=>{var n=i();a(c(n),()=>u.fallback??t,()=>m),s(e,n)}},e=>{var t=i();a(c(t),()=>u.children),s(e,t)}),s(l,h),r()}export{l as t};

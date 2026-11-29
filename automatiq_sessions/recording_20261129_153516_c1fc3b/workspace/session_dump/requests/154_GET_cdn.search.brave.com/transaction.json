@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "index": 154,
+    "unique_id": "6548.570_13e46d3e",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/site.Ba6ql0eF.webmanifest",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946780.987294,
+      "response_received_unix": 1795946780.998231,
+      "loading_finished_unix": 1795946780.988993,
+      "duration_ms": 10.94
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "access-control-max-age": "31536000",
+      "etag": "\"e87bfb5157d685d7d7a71812f4d30d61\"",
+      "x-amz-version-id": "ZwtrkDwEznw2Ta1Dg_Z5p4Cc5Dahy9fh",
+      "age": "1261332",
+      "access-control-allow-methods": "GET, HEAD",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "cACfzWa5RrB4ckTuBDwY7eMrhXAn3s1NwN4KXyRer2EtVm_lMRkAtw==",
+      "date": "Sat, 14 Nov 2026 19:43:50 GMT",
+      "content-type": "application/manifest+json",
+      "last-modified": "Wed, 05 Aug 2026 13:21:57 GMT",
+      "vary": "Origin,Access-Control-Request-Headers,Access-Control-Request-Method",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 258dae00745f74ffb9f4d3e7381b7212.cloudfront.net (CloudFront)",
+      "accept-ranges": "bytes",
+      "access-control-allow-origin": "*",
+      "content-length": "592",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "json",
+      "mime_type": "application/json",
+      "extension": "json",
+      "all_extensions": [
+        "json"
+      ],
+      "description": "JSON document",
+      "confidence": 0.9970368146896362,
+      "is_text": true,
+      "group": "code"
+    },
+    "has_body": true,
+    "mime_mismatch": true
+  }
+}

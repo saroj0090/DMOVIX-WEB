@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "files_verified": true,
+  "original_metadata": {
+    "recording_started": "2026-11-29T10:05:17.451+00:00",
+    "recording_ended": "2026-11-29T10:07:01.470+00:00",
+    "duration_seconds": 104.02,
+    "total_requests": 225,
+    "completed_requests": 265,
+    "failed_requests": 3,
+    "incomplete_requests": 8,
+    "total_actions": 2,
+    "blocked_by_blocklist": 0,
+    "timestamp_format": "ISO 8601 (YYYY-MM-DDTHH:MM:SS.sssZ)",
+    "timezone": "UTC",
+    "body_capture_stats": {
+      "success": 262,
+      "from_stream": 0,
+      "failed": 3,
+      "skip_redirect": 0,
+      "skip_no_content": 0,
+      "skip_cached": 0
+    },
+    "websocket_stats": {
+      "connections": 0,
+      "frames_sent": 0,
+      "frames_received": 0,
+      "frames_skipped": 0,
+      "blocked_by_blocklist": 0
+    },
+    "session_crashed": false,
+    "crash_timestamp": null,
+    "crash_error": null
+  }
+}

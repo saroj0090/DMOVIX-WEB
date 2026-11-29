@@ -1,0 +1,433 @@
+/**
+ * My List — Continue Watching + Watchlist, stored ONLY in the visitor's browser (localStorage).
+ * No accounts, no server calls, no cost. Data never leaves the device; use Export/Import on
+ * /my-list/ to move it to another browser.
+ *
+ * Storage (all values are plain JSON, versioned by key):
+ *   fs_cw_v1  Continue Watching  [{ k, type, id, t, img, u, y, s, e, time, dur, at }]  (max 30, newest first)
+ *   fs_wl_v1  Watchlist          [{ k, type, id, t, img, u, y, at }]                  (max 300, newest first)
+ *     k = "movie:123" | "tv:456" (one entry per title; TV keeps its latest episode)
+ *     u = site-relative path ("/title/x-123/" or ".../season/1/episode/3/")
+ *
+ * Everything read from storage is re-validated before use (a user — or another script — can edit
+ * localStorage): ids are positive ints, urls must be same-site paths, images must be TMDB or
+ * same-origin https, and all text is inserted with textContent, never innerHTML.
+ *
+ * Public API (window.FSMyList): progress(), inWatchlist(), toggleWatchlist(), removeContinue(), refresh().
+ * Event: "fs:mylist" on window whenever either list changes (also fired for changes from other tabs).
+ */
+( function () {
+	'use strict';
+
+	const CW_KEY = 'fs_cw_v1';
+	const WL_KEY = 'fs_wl_v1';
+	const CW_MAX = 30;
+	const WL_MAX = 300;
+
+	const cfg  = window.FSTREAM_MYLIST || {};
+	const i18n = Object.assign( {
+		continueTitle: 'Continue Watching',
+		listTitle: 'My List',
+		add: 'Add to My List',
+		inList: 'In My List',
+		remove: 'Remove',
+		movie: 'Movie',
+		tv: 'TV',
+		left: 'left',
+		emptyContinue: 'Nothing here yet — start watching something and it will show up so you can pick up where you left off.',
+		emptyList: 'Your list is empty. Tap the bookmark on any title to save it here.',
+		clearConfirm: 'Remove everything from this browser?',
+		importOk: 'Imported.',
+		importBad: 'That file is not a valid My List export.',
+		seeAll: 'See all',
+	}, cfg.i18n || {} );
+	const myListUrl = cfg.myListUrl || '/my-list/';
+
+	/* ------------------------------------------------------------------ storage */
+
+	function read( key ) {
+		try {
+			const raw = localStorage.getItem( key );
+			const arr = raw ? JSON.parse( raw ) : [];
+			return Array.isArray( arr ) ? arr.map( clean ).filter( Boolean ) : [];
+		} catch ( e ) { return []; }
+	}
+
+	function write( key, list, max ) {
+		try {
+			localStorage.setItem( key, JSON.stringify( list.slice( 0, max ) ) );
+			return true;
+		} catch ( e ) { return false; } // private mode / quota — non-fatal
+	}
+
+	function sitePath( u ) {
+		if ( typeof u !== 'string' ) return '';
+		try {
+			const url = new URL( u, location.origin );
+			if ( url.origin !== location.origin ) return '';
+			return url.pathname + url.search;
+		} catch ( e ) { return ''; }
+	}
+
+	function safeImg( src ) {
+		if ( typeof src !== 'string' ) return '';
+		return /^https:\/\/image\.tmdb\.org\/t\/p\/w\d+\/[\w\-.]+$/.test( src ) || sitePath( src ) ? src : '';
+	}
+
+	/** Validate + normalise one entry; returns null when unusable. */
+	function clean( e ) {
+		if ( ! e || typeof e !== 'object' ) return null;
+		const type = e.type === 'tv' ? 'tv' : ( e.type === 'movie' ? 'movie' : '' );
+		const id   = Math.floor( Number( e.id ) );
+		if ( ! type || ! ( id > 0 ) || id > 99999999 ) return null;
+		const u = sitePath( e.u );
+		if ( ! u ) return null;
+		const out = {
+			k: type + ':' + id, type, id, u,
+			t: String( e.t || '' ).slice( 0, 200 ),
+			img: safeImg( e.img ),
+			y: String( e.y || '' ).replace( /[^\d]/g, '' ).slice( 0, 4 ),
+			at: Number( e.at ) > 0 ? Number( e.at ) : 0,
+		};
+		if ( e.time !== undefined ) {
+			out.time = Math.max( 0, Number( e.time ) || 0 );
+			out.dur  = Math.max( 0, Number( e.dur ) || 0 );
+			out.s    = Math.max( 0, Math.floor( Number( e.s ) || 0 ) );
+			out.e    = Math.max( 0, Math.floor( Number( e.e ) || 0 ) );
+		}
+		return out.t ? out : null;
+	}
+
+	function emit() {
+		window.dispatchEvent( new CustomEvent( 'fs:mylist' ) );
+	}
+
+	/* ------------------------------------------------------------------ API */
+
+	const getCW = () => read( CW_KEY ).sort( ( a, b ) => b.at - a.at );
+	const getWL = () => read( WL_KEY ).sort( ( a, b ) => b.at - a.at );
+
+	function inWatchlist( type, id ) {
+		const k = ( type === 'tv' ? 'tv' : 'movie' ) + ':' + Number( id );
+		return getWL().some( ( e ) => e.k === k );
+	}
+
+	function toggleWatchlist( item ) {
+		const c = clean( Object.assign( { at: Date.now() }, item ) );
+		if ( ! c ) return false;
+		delete c.time; delete c.dur; delete c.s; delete c.e;
+		const list = getWL();
+		const idx  = list.findIndex( ( e ) => e.k === c.k );
+		let added;
+		if ( idx !== -1 ) { list.splice( idx, 1 ); added = false; }
+		else { list.unshift( c ); added = true; }
+		write( WL_KEY, list, WL_MAX );
+		emit();
+		return added;
+	}
+
+	function removeWatchlist( k ) {
+		write( WL_KEY, getWL().filter( ( e ) => e.k !== k ), WL_MAX );
+		emit();
+	}
+
+	function removeContinue( k ) {
+		write( CW_KEY, getCW().filter( ( e ) => e.k !== k ), CW_MAX );
+		emit();
+	}
+
+	let lastSaved = { k: '', time: -99, at: 0 };
+
+	/**
+	 * Called by the player while playing. Throttled: writes at most every ~8 s unless force=true
+	 * (pause / leaving the page). Titles under 30 s in, or finished (>95 % or <60 s left), are not kept.
+	 *
+	 * @param {Object}  p     { type, id, season, episode, time, duration }
+	 * @param {Object}  meta  { title, img, url (permalink of the title), year }
+	 * @param {boolean} force
+	 */
+	function progress( p, meta, force ) {
+		if ( ! p || ! meta || ! ( p.duration > 60 ) ) return;
+		const type = p.type === 'tv' ? 'tv' : 'movie';
+		const k    = type + ':' + Number( p.id );
+		const now  = Date.now();
+
+		const finished = p.time >= p.duration * 0.95 || p.duration - p.time < 60;
+		if ( finished ) {
+			if ( getCW().some( ( e ) => e.k === k && ( type === 'movie' || ( e.s === ( p.season | 0 ) && e.e === ( p.episode | 0 ) ) ) ) ) removeContinue( k );
+			return;
+		}
+		if ( p.time < 30 ) return;
+		if ( ! force && lastSaved.k === k && Math.abs( p.time - lastSaved.time ) < 8 && now - lastSaved.at < 8000 ) return;
+		lastSaved = { k, time: p.time, at: now };
+
+		let u = sitePath( meta.url );
+		if ( ! u ) return;
+		if ( type === 'tv' && p.season && p.episode ) {
+			u = u.replace( /\/?(\?.*)?$/, '/' ) + 'season/' + ( p.season | 0 ) + '/episode/' + ( p.episode | 0 ) + '/';
+		}
+		const entry = clean( {
+			type, id: p.id, t: meta.title, img: meta.img, u, y: meta.year, at: now,
+			time: p.time, dur: p.duration, s: p.season | 0, e: p.episode | 0,
+		} );
+		if ( ! entry ) return;
+		const list = getCW().filter( ( e ) => e.k !== k );
+		list.unshift( entry );
+		write( CW_KEY, list, CW_MAX );
+		emit();
+	}
+
+	/* ------------------------------------------------------------------ rendering */
+
+	function el( tag, cls, text ) {
+		const n = document.createElement( tag );
+		if ( cls ) n.className = cls;
+		if ( text !== undefined ) n.textContent = text;
+		return n;
+	}
+
+	function fmtLeft( sec ) {
+		const m = Math.max( 1, Math.round( sec / 60 ) );
+		return m >= 60 ? Math.floor( m / 60 ) + 'h ' + ( m % 60 ) + 'm' : m + 'm';
+	}
+
+	function buildCard( entry, kind ) {
+		const a = el( 'a', 'fs-card fs-card--mylist' );
+		a.href = entry.u;
+		a.dataset.tmdbId = entry.id;
+		a.dataset.type   = entry.type;
+		a.dataset.fsBm   = '1'; // never decorate these with a bookmark button
+
+		const poster = el( 'div', 'fs-card__poster' );
+		const img = entry.img ? el( 'img' ) : null;
+		if ( img ) {
+			img.src = entry.img; img.alt = entry.t; img.loading = 'lazy'; img.width = 342; img.height = 513;
+			poster.appendChild( img );
+		} else {
+			poster.appendChild( el( 'div', 'fs-card__placeholder' ) );
+		}
+		poster.appendChild( el( 'span', 'fs-card__type fs-card__type--' + entry.type, entry.type === 'tv' ? i18n.tv : i18n.movie ) );
+
+		const play = el( 'span', 'fs-card__play' );
+		play.setAttribute( 'aria-hidden', 'true' );
+		play.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>'; // static markup, no user data
+		poster.appendChild( play );
+
+		if ( kind === 'continue' && entry.dur > 0 ) {
+			const bar = el( 'div', 'fs-card__progress' );
+			const fill = el( 'span' );
+			fill.style.width = Math.min( 100, Math.max( 2, ( entry.time / entry.dur ) * 100 ) ) + '%';
+			bar.appendChild( fill );
+			poster.appendChild( bar );
+		}
+
+		const rm = el( 'button', 'fs-card__remove' );
+		rm.type = 'button';
+		rm.setAttribute( 'aria-label', i18n.remove + ': ' + entry.t );
+		rm.title = i18n.remove;
+		rm.textContent = '×';
+		rm.addEventListener( 'click', ( ev ) => {
+			ev.preventDefault(); ev.stopPropagation();
+			if ( kind === 'continue' ) removeContinue( entry.k ); else removeWatchlist( entry.k );
+		} );
+		poster.appendChild( rm );
+		a.appendChild( poster );
+
+		const meta = el( 'div', 'fs-card__meta' );
+		meta.appendChild( el( 'span', 'fs-card__title', entry.t ) );
+		let sub = entry.y;
+		if ( kind === 'continue' ) {
+			const bits = [];
+			if ( entry.type === 'tv' && entry.s && entry.e ) bits.push( 'S' + entry.s + ' E' + entry.e );
+			if ( entry.dur > 0 ) bits.push( fmtLeft( entry.dur - entry.time ) + ' ' + i18n.left );
+			sub = bits.join( ' · ' );
+		}
+		meta.appendChild( el( 'span', 'fs-card__year', sub ) );
+		a.appendChild( meta );
+		return a;
+	}
+
+	function fillTrack( track, list, kind ) {
+		track.textContent = '';
+		list.forEach( ( e ) => track.appendChild( buildCard( e, kind ) ) );
+	}
+
+	/** Home-page rows: <section data-mylist-row="continue|list" hidden> — shown only when there is something. */
+	function renderRows() {
+		document.querySelectorAll( '[data-mylist-row]' ).forEach( ( sec ) => {
+			const kind = sec.dataset.mylistRow;
+			const list = ( kind === 'continue' ? getCW() : getWL() ).slice( 0, 20 );
+			const track = sec.querySelector( '.fs-row__track' );
+			if ( ! track ) return;
+			sec.hidden = list.length === 0;
+			if ( list.length ) fillTrack( track, list, kind );
+		} );
+	}
+
+	/** /my-list/ page grids. */
+	function renderPage() {
+		const cw = document.getElementById( 'fs-ml-continue' );
+		const wl = document.getElementById( 'fs-ml-list' );
+		if ( cw ) {
+			const list = getCW();
+			fillTrack( cw, list, 'continue' );
+			cw.classList.toggle( 'is-empty', ! list.length );
+			if ( ! list.length ) cw.appendChild( el( 'p', 'fs-empty', i18n.emptyContinue ) );
+		}
+		if ( wl ) {
+			const list = getWL();
+			fillTrack( wl, list, 'list' );
+			wl.classList.toggle( 'is-empty', ! list.length );
+			if ( ! list.length ) wl.appendChild( el( 'p', 'fs-empty', i18n.emptyList ) );
+		}
+	}
+
+	/* ------------------------------------------------------------------ bookmark buttons */
+
+	function itemFromDataset( d ) {
+		return { type: d.type, id: d.id, t: d.title, img: d.img, u: d.url, y: d.year };
+	}
+
+	function wlKeys() { return new Set( getWL().map( ( e ) => e.k ) ); }
+	const keyOf = ( type, id ) => ( type === 'tv' ? 'tv' : 'movie' ) + ':' + Number( id );
+
+	function syncButtons() {
+		const keys = wlKeys();
+		document.querySelectorAll( '[data-mylist-toggle]' ).forEach( ( b ) => {
+			const on = keys.has( keyOf( b.dataset.type, b.dataset.id ) );
+			b.setAttribute( 'aria-pressed', on ? 'true' : 'false' );
+			b.classList.toggle( 'is-on', on );
+			const label = b.querySelector( '.fs-mylist-btn__label' );
+			if ( label ) label.textContent = on ? i18n.inList : i18n.add;
+		} );
+		document.querySelectorAll( '.fs-card__bm' ).forEach( ( b ) => {
+			const on = keys.has( keyOf( b.dataset.type, b.dataset.id ) );
+			b.setAttribute( 'aria-pressed', on ? 'true' : 'false' );
+			b.classList.toggle( 'is-on', on );
+		} );
+	}
+
+	const BM_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z" fill="currentColor"/></svg>';
+
+	/** Adds a bookmark button to every poster card (server-rendered and AJAX-loaded). */
+	function decorateCards( root ) {
+		const keys = wlKeys();
+		( root || document ).querySelectorAll( 'a.fs-card:not([data-fs-bm])' ).forEach( ( card ) => {
+			card.dataset.fsBm = '1';
+			const poster = card.querySelector( '.fs-card__poster' );
+			const id = card.dataset.tmdbId, type = card.dataset.type;
+			if ( ! poster || ! id || ! type ) return;
+			const titleEl = card.querySelector( '.fs-card__title' );
+			const imgEl   = card.querySelector( '.fs-card__poster img' );
+			const yearEl  = card.querySelector( '.fs-card__year' );
+			const path    = sitePath( card.getAttribute( 'href' ) || '' );
+			// /go/… lazy links aren't a real page yet — still fine to save: the link keeps working.
+			const btn = el( 'button', 'fs-card__bm' );
+			btn.type = 'button';
+			btn.dataset.id = id; btn.dataset.type = type;
+			btn.dataset.title = titleEl ? titleEl.textContent : '';
+			btn.dataset.img   = imgEl ? imgEl.getAttribute( 'src' ) || '' : '';
+			btn.dataset.url   = path;
+			btn.dataset.year  = yearEl ? yearEl.textContent : '';
+			btn.setAttribute( 'aria-label', i18n.add + ': ' + btn.dataset.title );
+			btn.title = i18n.add;
+			btn.innerHTML = BM_SVG; // static markup
+			btn.setAttribute( 'aria-pressed', keys.has( keyOf( type, id ) ) ? 'true' : 'false' );
+			btn.classList.toggle( 'is-on', btn.getAttribute( 'aria-pressed' ) === 'true' );
+			poster.appendChild( btn );
+		} );
+	}
+
+	document.addEventListener( 'click', ( ev ) => {
+		const t = ev.target.closest( '[data-mylist-toggle], .fs-card__bm' );
+		if ( ! t ) return;
+		ev.preventDefault();
+		ev.stopPropagation(); // card bookmark sits inside the card's <a>
+		toggleWatchlist( itemFromDataset( t.dataset ) );
+	}, true );
+
+	/* ------------------------------------------------------------------ my-list page tools */
+
+	function exportData() {
+		const blob = new Blob( [ JSON.stringify( { v: 1, cw: getCW(), wl: getWL() }, null, 1 ) ], { type: 'application/json' } );
+		const a = el( 'a' );
+		a.href = URL.createObjectURL( blob );
+		a.download = 'my-list-' + new Date().toISOString().slice( 0, 10 ) + '.json';
+		document.body.appendChild( a ); a.click(); a.remove();
+		setTimeout( () => URL.revokeObjectURL( a.href ), 2000 );
+	}
+
+	function mergeInto( key, incoming, max ) {
+		const map = new Map();
+		read( key ).concat( ( Array.isArray( incoming ) ? incoming : [] ).map( clean ).filter( Boolean ) )
+			.forEach( ( e ) => { const cur = map.get( e.k ); if ( ! cur || e.at > cur.at ) map.set( e.k, e ); } );
+		write( key, Array.from( map.values() ).sort( ( a, b ) => b.at - a.at ), max );
+	}
+
+	function importFile( file, done ) {
+		const fr = new FileReader();
+		fr.onload = () => {
+			try {
+				const data = JSON.parse( String( fr.result ) );
+				if ( ! data || data.v !== 1 ) throw new Error( 'bad' );
+				mergeInto( CW_KEY, data.cw, CW_MAX );
+				mergeInto( WL_KEY, data.wl, WL_MAX );
+				emit();
+				done( true );
+			} catch ( e ) { done( false ); }
+		};
+		fr.onerror = () => done( false );
+		fr.readAsText( file.slice( 0, 2 * 1024 * 1024 ) );
+	}
+
+	function initPageTools() {
+		const exp = document.getElementById( 'fs-ml-export' );
+		const imp = document.getElementById( 'fs-ml-import' );
+		const clr = document.getElementById( 'fs-ml-clear' );
+		const msg = document.getElementById( 'fs-ml-msg' );
+		if ( exp ) exp.addEventListener( 'click', exportData );
+		if ( imp ) imp.addEventListener( 'change', () => {
+			if ( ! imp.files || ! imp.files[ 0 ] ) return;
+			importFile( imp.files[ 0 ], ( ok ) => { if ( msg ) msg.textContent = ok ? i18n.importOk : i18n.importBad; imp.value = ''; } );
+		} );
+		if ( clr ) clr.addEventListener( 'click', () => {
+			if ( ! window.confirm( i18n.clearConfirm ) ) return;
+			try { localStorage.removeItem( CW_KEY ); localStorage.removeItem( WL_KEY ); } catch ( e ) { /* ignore */ }
+			emit();
+		} );
+	}
+
+	/* ------------------------------------------------------------------ boot */
+
+	function refresh() {
+		renderRows();
+		renderPage();
+		syncButtons();
+	}
+
+	window.FSMyList = { progress, inWatchlist, toggleWatchlist, removeContinue, refresh };
+
+	window.addEventListener( 'fs:mylist', refresh );
+	window.addEventListener( 'storage', ( ev ) => { if ( ev.key === CW_KEY || ev.key === WL_KEY || ev.key === null ) refresh(); } );
+
+	function boot() {
+		decorateCards();
+		refresh();
+		initPageTools();
+		// AJAX-loaded rows / infinite grids add cards later.
+		if ( window.MutationObserver ) {
+			let pending = false;
+			new MutationObserver( () => {
+				if ( pending ) return;
+				pending = true;
+				requestAnimationFrame( () => { pending = false; decorateCards(); } );
+			} ).observe( document.body, { childList: true, subtree: true } );
+		}
+	}
+
+	if ( document.readyState === 'loading' ) document.addEventListener( 'DOMContentLoaded', boot );
+	else boot();
+
+	// myListUrl is exposed for templates that want to link to the page.
+	window.FSMyList.url = myListUrl;
+}() );

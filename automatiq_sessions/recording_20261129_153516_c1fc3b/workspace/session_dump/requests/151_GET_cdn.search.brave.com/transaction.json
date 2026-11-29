@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "index": 151,
+    "unique_id": "6548.560_39459342",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/default-general.Cr-Ts7Of.svg",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946780.957309,
+      "response_received_unix": 1795946780.957471,
+      "loading_finished_unix": 1795946780.957506,
+      "duration_ms": 0.16
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "Referer": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/app.CjbUJIVs.css"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "x-amz-version-id": "I.q56obx.vtDTEX9hiiX1G.qxRqakndD",
+      "etag": "\"742f5622dbe5925e65e3fe837e805418\"",
+      "age": "27428576",
+      "x-content-type-options": "nosniff",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-cache": "Hit from cloudfront",
+      "x-amz-cf-id": "-DhzHzf-RJF8_Snw1GR29jY0EUGuv58GU3Vr16l4lo39eR_wIG-56g==",
+      "date": "Thu, 15 Jan 2026 23:03:05 GMT",
+      "content-type": "image/svg+xml",
+      "vary": "Origin",
+      "last-modified": "Mon, 05 Jan 2026 13:14:37 GMT",
+      "x-frame-options": "DENY",
+      "content-security-policy": "sandbox",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cross-origin-opener-policy": "same-origin",
+      "via": "1.1 e7bbc637cde2631c94064f4bd98406c8.cloudfront.net (CloudFront)",
+      "accept-ranges": "bytes",
+      "content-length": "849",
+      "x-amz-cf-pop": "BLR50-P1",
+      "server": "AmazonS3",
+      "x-amz-server-side-encryption": "AES256"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {},
+    "content_detection": {
+      "label": "svg",
+      "mime_type": "image/svg+xml",
+      "extension": "svg",
+      "all_extensions": [
+        "svg"
+      ],
+      "description": "SVG Scalable Vector Graphics image data",
+      "confidence": 0.9999619722366333,
+      "is_text": true,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "index": 79,
+    "unique_id": "6548.291_24debf6d",
+    "method": "GET",
+    "url": "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/favicon.CVXAaejQ.svg",
+    "status": 200,
+    "redirected": false,
+    "redirected_to_url": null,
+    "timing": {
+      "request_sent_unix": 1795946762.101392,
+      "response_received_unix": 1795946762.13896,
+      "loading_finished_unix": 1795946762.1292088,
+      "duration_ms": 37.57
+    },
+    "security": {
+      "has_authorization": false,
+      "has_proxy_authorization": false,
+      "has_challenge": false
+    }
+  },
+  "request": {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "Referer": "https://search.brave.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "cookies_sent": [],
+    "cookies_sent_detailed": [],
+    "content_detection": null,
+    "has_payload": false
+  },
+  "response": {
+    "headers": {
+      "age": "651904",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "content-encoding": "gzip",
+      "content-security-policy": "sandbox",
+      "content-type": "image/svg+xml",
+      "cross-origin-opener-policy": "same-origin",
+      "date": "Sat, 21 Nov 2026 21:00:57 GMT",
+      "etag": "W/\"5ffebae2d51280aa0bf259c7515a0f5b\"",
+      "last-modified": "Wed, 05 Aug 2026 13:21:57 GMT",
+      "server": "AmazonS3",
+      "vary": "Origin,Accept-Encoding",
+      "via": "1.1 b76856b4c353f872f6e40939a077ee2e.cloudfront.net (CloudFront)",
+      "x-amz-cf-id": "rqfKy0019Hgqro4kuq00mLnpWhWKC-WyE0QAOxNbOoXH9Cy2U2F85A==",
+      "x-amz-cf-pop": "BLR50-P1",
+      "x-amz-server-side-encryption": "AES256",
+      "x-amz-version-id": "AB4hq90IICGbL0KMImw9jEkocuOh_6gz",
+      "x-cache": "Hit from cloudfront",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "DENY"
+    },
+    "cookies_set": [],
+    "cookies_set_detailed": {
+      "blocked": [],
+      "exempted": []
+    },
+    "content_detection": {
+      "label": "svg",
+      "mime_type": "image/svg+xml",
+      "extension": "svg",
+      "all_extensions": [
+        "svg"
+      ],
+      "description": "SVG Scalable Vector Graphics image data",
+      "confidence": 0.9992790818214417,
+      "is_text": true,
+      "group": "image"
+    },
+    "has_body": true,
+    "mime_mismatch": false
+  }
+}
